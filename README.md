@@ -55,6 +55,10 @@ The node can be used as a tool by n8n's **AI Agent**. Add it from the agent's **
 
 On self-hosted n8n, using a community node as an AI tool needs the environment variable `N8N_COMMUNITY_PACKAGES_ALLOW_TOOL_USAGE=true`.
 
+### Or use n8n's MCP Client
+
+NeoCore Cloud is also an MCP server, so n8n's built-in **MCP Client** and **MCP Client Tool** nodes can reach it without this package: set the endpoint to `https://cloud.aiforge.uk/mcp` (HTTP Streamable), choose **Bearer Auth**, and paste the same device key as the token.
+
 ## Example workflows
 
 **Chat agent with memory.** Chat Trigger → AI Agent (any chat model) with two NeoCore tools: *Search* (query from AI) and *Remember* (text from AI). The agent looks things up before it answers and saves what the user asks it to remember.
@@ -65,7 +69,7 @@ On self-hosted n8n, using a community node as an AI tool needs the environment v
 
 ## Compatibility
 
-Built and tested with n8n 2.50 on Node.js 24. It has no runtime dependencies.
+Built and tested with n8n 2.50 on Node.js 24, as a workflow node and as a tool of the AI Agent node (version 2.2). It has no runtime dependencies.
 
 ## Resources
 

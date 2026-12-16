@@ -1,0 +1,60 @@
+{
+	"name": "n8n-nodes-neocore",
+	"version": "0.1.0",
+	"description": "n8n node for NeoCore: search, open and add to the memory of your past AI chats from workflows and AI agents",
+	"license": "MIT",
+	"homepage": "https://github.com/VincentPorquet777/n8n-nodes-neocore#readme",
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"neocore",
+		"memory",
+		"ai-memory",
+		"mcp",
+		"ai-agent"
+	],
+	"author": {
+		"name": "Vincent Porquet",
+		"email": "vincent@aiforge.uk",
+		"url": "https://github.com/VincentPorquet777"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/VincentPorquet777/n8n-nodes-neocore.git"
+	},
+	"bugs": {
+		"url": "https://github.com/VincentPorquet777/n8n-nodes-neocore/issues"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/NeoCoreApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/NeoCore/NeoCore.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "*",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

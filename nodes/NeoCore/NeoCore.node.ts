@@ -111,8 +111,10 @@ export class NeoCore implements INodeType {
 			const request: IHttpRequestOptions = {
 				method: 'POST',
 				url: `${baseUrl}/v1/memory/${route}`,
-				headers: { Accept: 'application/json' },
-				body: compact(body),
+				headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+				// Sent as text: n8n leaves an empty object out of the request, and NeoCore
+				// wants a JSON body even when an operation has nothing to pass ({}).
+				body: JSON.stringify(compact(body)),
 				json: true,
 			};
 

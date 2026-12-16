@@ -69,7 +69,7 @@ NeoCore Cloud is also an MCP server, so n8n's built-in **MCP Client** and **MCP 
 
 ## Compatibility
 
-Built and tested with n8n 2.50 on Node.js 24, as a workflow node and as a tool of the AI Agent node (version 2.2). It has no runtime dependencies.
+Built and tested with n8n 2.50 on Node.js 24, as a workflow node and as a tool of the AI Agent node (versions 2.2 and 3.1). It has no runtime dependencies.
 
 ## Resources
 

@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-neocore",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node for NeoCore: search, open and add to the memory of your past AI chats from workflows and AI agents",
 	"license": "MIT",
 	"homepage": "https://github.com/VincentPorquet777/n8n-nodes-neocore#readme",

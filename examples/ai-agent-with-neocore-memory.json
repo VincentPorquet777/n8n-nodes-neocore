@@ -92,7 +92,7 @@
     {
       "parameters": {
         "content": "## AI agent with NeoCore memory\n**Who it's for:** anyone who works with several AI apps (Claude, ChatGPT, Codex, Grok and others) and wants an n8n agent that knows what was already said and decided there.\n\n**How it works**\n1. A chat message comes in.\n2. Before it answers anything about the user, their projects or past decisions, the agent calls **Search NeoCore** and uses what it finds, with dates when they matter.\n3. When the user asks it to remember something, it calls **Save to NeoCore** with one clear sentence. Every AI connected to the same memory can find it later.\n4. If NeoCore has nothing on the topic, the agent says so instead of guessing.\n\n**Simple Memory** holds the current conversation only. **NeoCore** keeps everything after it ends.",
-        "height": 440,
+        "height": 420,
         "width": 500,
         "color": 4
       },
@@ -108,7 +108,7 @@
     {
       "parameters": {
         "content": "## Setup (about 3 minutes)\n1. Install the community node **n8n-nodes-neocore** under Settings > Community Nodes ([how to install community nodes](https://docs.n8n.io/integrations/community-nodes/installation/)).\n2. Sign in at https://cloud.aiforge.uk/account, request a device key under **Devices**, and create a **NeoCore API** credential with it. Press **Test** to check it.\n3. Pick that credential in **Search NeoCore** and **Save to NeoCore**.\n4. Add your OpenAI credential to **OpenAI Chat Model**, or swap in any chat model that can call tools.\n5. Open the chat and ask about something you discussed before, for example: \"What did we decide about the launch date?\"",
-        "height": 380,
+        "height": 300,
         "width": 500,
         "color": 5
       },
@@ -118,15 +118,15 @@
       "typeVersion": 1,
       "position": [
         -600,
-        220
+        200
       ]
     },
     {
       "parameters": {
         "content": "## Requirements\n- **Self-hosted n8n.** n8n-nodes-neocore is a community node that is not verified yet, so n8n Cloud can't install it.\n- Tested on n8n 2.50.12 with n8n-nodes-neocore 0.1.1 and the AI Agent node 3.1.\n- A NeoCore account (cloud.aiforge.uk) and a chat model that supports tool calling.\n\n## Limits\n- The model decides when to call the tools. The system message tells it to search first, but small models sometimes skip the search.\n- Each save adds a new fact, so asking twice can store the same fact twice.\n- Everything saved is visible to every AI connected to the same NeoCore memory. Don't save passwords or keys.\n- If the device key is wrong or revoked, both tools fail. Re-check the credential with **Test**.",
-        "height": 480,
+        "height": 400,
         "width": 500,
-        "color": 3
+        "color": 6
       },
       "id": "a1b2c3d4-0001-4000-8000-000000000009",
       "name": "Sticky Note2",

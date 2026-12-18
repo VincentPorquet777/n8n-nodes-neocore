@@ -61,7 +61,7 @@ NeoCore Cloud is also an MCP server, so n8n's built-in **MCP Client** and **MCP 
 
 ## Example workflows
 
-**Chat agent with memory.** Chat Trigger → AI Agent (any chat model) with two NeoCore tools: *Search* (query from AI) and *Remember* (text from AI). The agent looks things up before it answers and saves what the user asks it to remember. Ready to import: [examples/ai-agent-with-neocore-memory.json](examples/ai-agent-with-neocore-memory.json).
+**Chat agent with long-term memory (tutorial).** Chat Trigger → AI Agent (any chat model) with short-term memory for the current chat and two NeoCore tools: *Search* (query from AI) and *Remember* (text from AI). The agent looks things up before it answers and saves what the user asks it to remember; numbered sticky notes explain each step, with a "Try it" walkthrough. Ready to import: [examples/ai-agent-with-neocore-memory.json](examples/ai-agent-with-neocore-memory.json).
 
 **Morning brief.** Schedule Trigger (every weekday, 8:00) → NeoCore *Get Timeline* (since: yesterday) → a chat model that writes a short summary → Email, Slack or Telegram.
 
